@@ -25,6 +25,20 @@ pip install torch transformers fairscale flash-attn tqdm
 
 > Download EAGLE models from their repo (https://github.com/SafeAILab/EAGLE)
 
+Alternaitvely, use uv to setup dependencies
+
+```bash
+  # Create new venv
+  uv venv
+  source .venv/bin/activate
+
+  # Install PyTorch first (needed for flash-attn)
+  uv pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+  # Install remaining packages
+  uv pip install -r requirements.txt --no-build-isolation
+```
+
 ### Folder Structure
 
 ```
